@@ -12,12 +12,14 @@ Building scalable backend systems, modern APIs and intelligent data platforms wi
 
 **Public Data Platform**
 
-* Multi-source data integration (CAGED, IBGE & future datasets)
+* Multi-source data integration (CAGED, IBGE & Receita Federal Brasileira)
 * REST API
 * Automated ETL Pipelines
 * PostgreSQL Database
 * Modular Architecture
 * Scheduler & Background Jobs
+* Clean Code
+* clean architecture
 
 **Stack**
 
@@ -40,7 +42,7 @@ Building scalable backend systems, modern APIs and intelligent data platforms wi
 
 ### Languages
 
-`Python` `Java` `SQL`
+`Python`  `PostgreSQL`
 
 ### Backend
 
